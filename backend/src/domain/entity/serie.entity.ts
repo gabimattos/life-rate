@@ -3,13 +3,13 @@ export class Serie {
     title: string;
     year: number;
     rate: number;
-    director: string;
+    stream: string;
     
-    constructor(id: string, title: string, year: number, rate: number, director: string) {
+    constructor(id: string, title: string, year: number, rate: number, stream: string) {
         this.id = id;
         this.title = title;
         this.year = year;
         this.rate = rate;
-        this.director = director;
+        this.stream = stream;
     }
 }
